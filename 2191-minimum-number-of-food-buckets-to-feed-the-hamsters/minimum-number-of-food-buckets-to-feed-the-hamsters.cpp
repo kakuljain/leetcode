@@ -10,8 +10,6 @@ public:
                 if (i > 0 && hamsters[i-1] == 'B')
                     continue;
 
-                if (i < n-1 && hamsters[i+1] == 'B')
-                    continue;
 
                 if (i < n-1 && hamsters[i+1] == '.') {
                     ans++;
