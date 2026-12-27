@@ -3,19 +3,19 @@ public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
         vector<int> ans;
         unordered_map<int, int> mpp;
-        set<int> s;
+       
         for (auto it : bulbs) {
             mpp[it]++;
         }
-        for (auto x : bulbs) {
-            s.insert(x);
-        }
-        for (auto i : s) {
+        
+        
+        for (auto i : mpp) {
 
-            if (mpp[i] % 2 == 1) {
-                ans.push_back(i);
+            if (i.second%2 == 1) {
+                ans.push_back(i.first);
             }
         }
+        sort(ans.begin(),ans.end());
         return ans;
     }
 };
